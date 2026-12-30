@@ -10,7 +10,7 @@ UI と AI は semantic / component token だけを参照します。
 |----------|----------|------|
 | Surface | `color.surface.primary` / `secondary` / `tertiary` / `overlay` | ページ、カード、浮いた面、overlay |
 | Text | `color.text.primary` / `secondary` / `disabled` / `inverse` / `link` / `link-hover` | 情報階層と状態 |
-| Border | `color.border.default` / `strong` / `focus` | 境界、強調、focus |
+| Border | `color.border.default` / `strong` / `control` / `focus` | 境界、強調、操作部品、focus |
 | Action | `color.action.primary` / `primary-hover` / `secondary` | 操作の優先順位 |
 | Feedback | `color.feedback.success` / `warning` / `danger` / `info` | 状態の意味 |
 | Interactive | `color.interactive.hover` / `active` | 行や control の状態 |
@@ -58,8 +58,10 @@ component 利用側はこれらを上書きせず、props で意図を指定し�
 
 ## アクセシビリティ
 
-- 通常テキストは WCAG 2.2 AA のコントラストを満たす。
+- 通常テキストは WCAG 2.2 AA のコントラストを満たす。placeholder も通常テキストとして扱う。
+- 入力欄など操作部品の境界は `color.border.control` を使い、隣接背景に対して 3:1 以上にする。
 - focus ring は周囲の surface に対して識別できる。
+- 計測は `npm run check:contrast`。
 - error / warning / success は非色覚情報を持つ。
 - disabled は読めることと、操作不能が支援技術へ伝わることを分けて確認する。
 

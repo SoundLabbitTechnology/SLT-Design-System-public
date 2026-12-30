@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 0.5.0 — 2026-12-30
+
+### Added
+
+- スライド専用の寸法トークン、内容別の7構成、固定半径の図形、編集可能な表のHTML・PPTX・Google Slides出力を追加。製品UIと旧版の描画APIは維持。
+- 入力境界用の semantic token `color.border.control` を追加。ライト表示では隣接背景に対して 3:1 以上、ダーク表示は従来の入力境界値を維持。
+
+### Changed
+
+- ライト表示の操作部品コントラストを WCAG 2.x AA に合わせた。`sound-laboratory` light の primary / focus を既存の濃い gold に寄せ、placeholder は `text.secondary` を使う。token 値変更のため minor。
+
 ## 0.4.7 — 2026-07-20
 
 ### Added

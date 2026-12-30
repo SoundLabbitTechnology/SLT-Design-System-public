@@ -1,6 +1,6 @@
 {
   "name": "@soundlabbit/design-system",
-  "version": "0.4.7",
+  "version": "0.5.0",
   "description": "Sound Labbit Technology design system — DTCG tokens, themed CSS, and React components (public distribution mirror)",
   "license": "UNLICENSED",
   "private": false,
@@ -17,6 +17,11 @@
     "./tokens.css": "./dist/slt-tokens.css",
     "./utilities.css": "./styles/utilities.css",
     "./tokens.json": "./dist/slt-tokens.json",
+    "./slides": {
+      "types": "./dist-slides/index.d.ts",
+      "import": "./dist-slides/index.js"
+    },
+    "./slides/vessel.css": "./src/slides/slide-vessel.css",
     "./ai-dash/dark.css": "./dist/ai-dash/dark/tokens.css",
     "./ai-dash/light.css": "./dist/ai-dash/light/tokens.css",
     "./sound-laboratory/dark.css": "./dist/sound-laboratory/dark/tokens.css",
@@ -27,14 +32,25 @@
       "import": "./dist-ui/index.js",
       "default": "./dist-ui/index.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./slides/modern": {
+      "types": "./dist-slides/modern.d.ts",
+      "import": "./dist-slides/modern.js"
+    },
+    "./slides/pptx": {
+      "types": "./dist-slides/export-pptx.d.ts",
+      "import": "./dist-slides/export-pptx.js"
+    }
   },
   "files": [
     "dist",
     "dist-ui",
     "styles",
     "design-tokens",
-    "README.md"
+    "README.md",
+    "dist-slides",
+    "src/slides/assets",
+    "src/slides/slide-vessel.css"
   ],
   "workspaces": [
     "site"
@@ -71,7 +87,9 @@
     "@radix-ui/react-dialog": "^1.1.18",
     "@radix-ui/react-slot": "^1.3.0",
     "@radix-ui/react-toast": "^1.2.18",
-    "clsx": "^2.1.1"
+    "clsx": "^2.1.1",
+    "pptxgenjs": "^4.0.1",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@types/react": "^19.2.17",

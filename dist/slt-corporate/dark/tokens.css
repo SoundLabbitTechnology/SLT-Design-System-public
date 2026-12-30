@@ -126,6 +126,8 @@
   --color-blue-600: #2563EB;
   --color-blue-700: #1D4ED8;
   --color-blue-800: #1E40AF;
+  /* 入力欄など操作部品の境界。ダーク表示の既存境界を維持 */
+  --color-border-control: rgba(255, 255, 255, 0.15);
   --color-border-default: rgba(255, 255, 255, 0.15);
   --color-border-focus: #D3C193;
   --color-border-strong: rgba(211, 193, 147, 0.50);
@@ -210,6 +212,10 @@
   --color-red-500: #EF4444;
   --color-red-600: #DC2626;
   --color-red-700: #B91C1C;
+  --color-slide-cell-danger: #E0896F;
+  --color-slide-cell-info: #8FA5C0;
+  --color-slide-cell-success: #7BBD8B;
+  --color-slide-cell-warning: #E2B156;
   --color-surface-brand: #0F172A;
   --color-surface-inverse: #FFFFFF;
   --color-surface-overlay: rgba(30, 41, 59, 0.90);
@@ -296,6 +302,8 @@
   --font-family-en: Inter, 'Noto Sans JP', sans-serif;
   --font-family-jp: 'M PLUS Rounded 1c', 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif;
   --font-family-mono: 'Geist Mono', 'JetBrains Mono', Menlo, monospace;
+  /* スライド器専用。corporate（M PLUS Rounded 1c）は変えない */
+  --font-family-slide: 'M PLUS 1p', sans-serif;
   --font-lineHeight-base: 1.7;
   --font-lineHeight-relaxed: 1.9;
   --font-lineHeight-tight: 1.4;
@@ -303,10 +311,20 @@
   --font-size-3xl: 40px;
   --font-size-lg: 20px;
   --font-size-md: 16px;
+  --font-size-slide-body: 26px;
+  --font-size-slide-close: 76px;
+  --font-size-slide-cover: 100px;
+  --font-size-slide-cover-sub: 42px;
+  --font-size-slide-kpi: 104px;
+  --font-size-slide-section: 68px;
+  --font-size-slide-statement: 56px;
+  --font-size-slide-sub: 28px;
+  --font-size-slide-title: 44px;
   --font-size-sm: 14px;
   --font-size-xl: 24px;
   --font-size-xs: 12px;
   --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
   --font-weight-medium: 500;
   --font-weight-regular: 400;
   /* hamburger-menu-button */
@@ -329,11 +347,13 @@
   --input-bg: #0F172A;
   /* DADS Readonly ステート用背景 */
   --input-bg-readonly: #1E293B;
+  /* 操作部品の境界。隣接背景に対して 3:1 以上 */
   --input-border: rgba(255, 255, 255, 0.15);
   --input-border-error: #EF4444;
   --input-border-focus: #D3C193;
   --input-min-height: 44px;
-  --input-placeholder: #64748B;
+  /* 例文。通常テキストとして 4.5:1 以上。disabled とは分ける */
+  --input-placeholder: #94A3B8;
   --input-radius: 8px;
   --input-text: #F1F5F9;
   /* list */
@@ -403,6 +423,10 @@
   /* 視覚上の円サイズ。タップ領域は min-height で44pxを別途確保 */
   --radio-size: 20px;
   /* radius */
+  /* スライドのカード・パネル。UI の既存 xl（16px）は変えない */
+  --radius-2xl: 20px;
+  /* スライドの大パネル */
+  --radius-3xl: 32px;
   --radius-full: 9999px;
   --radius-lg: 12px;
   --radius-md: 8px;
@@ -445,10 +469,15 @@
   --shadow-level2: 0px 4px 12px -2px #0F172A21;
   --shadow-level3: 0px 12px 32px -4px #0F172A2E;
   /* shape */
+  /* スライドのカード・パネル 20px */
+  --shape-radius-2xl: 20px;
+  /* スライドの大パネル 32px */
+  --shape-radius-3xl: 32px;
   --shape-radius-full: 9999px;
   --shape-radius-lg: 12px;
   --shape-radius-md: 8px;
   --shape-radius-sm: 4px;
+  --shape-radius-xl: 16px;
   /* site-header */
   --site-header-bg: #0F172A;
   --site-header-border: rgba(255, 255, 255, 0.15);
@@ -460,6 +489,92 @@
   --skeleton-bg: #334155;
   --skeleton-bg-highlight: #1E293B;
   --skeleton-radius: 4px;
+  /* slide-document */
+  --slide-document-body: 28px;
+  --slide-document-body-bottom: 892px;
+  --slide-document-card-radius: 16px;
+  --slide-document-card-title: 32px;
+  --slide-document-gap: 24px;
+  --slide-document-height: 1080px;
+  --slide-document-lead: 36px;
+  --slide-document-number: 52px;
+  --slide-document-pad: 120px;
+  --slide-document-pill-radius: 18px;
+  --slide-document-small: 24px;
+  --slide-document-statement: 52px;
+  --slide-document-stroke: 1px;
+  --slide-document-table-head-row: 88px;
+  --slide-document-table-header: 30px;
+  --slide-document-table-inset: 20px;
+  --slide-document-table-row: 132px;
+  --slide-document-title: 60px;
+  --slide-document-width: 1920px;
+  /* slide */
+  --slide-chrome-badge-border: #EF4444;
+  --slide-chrome-badge-text: #EF4444;
+  --slide-chrome-footer-on-cover: #FFFFFF;
+  --slide-chrome-footer-on-paper: #0F172A;
+  --slide-chrome-logo-on-cover: #FFFFFF;
+  --slide-chrome-logo-on-paper: #0F172A;
+  --slide-chrome-rail-on-cover: #D3C193;
+  --slide-chrome-rail-on-paper: #0F172A;
+  --slide-surface-card: #0F172A;
+  --slide-surface-cover: #0F172A;
+  --slide-surface-panel: #EAE1CF;
+  --slide-surface-paper: #D3C193;
+  --slide-table-cell-danger: #E0896F;
+  --slide-table-cell-info: #8FA5C0;
+  --slide-table-cell-success: #7BBD8B;
+  --slide-table-cell-warning: #E2B156;
+  --slide-table-header-danger: #EF4444;
+  --slide-table-header-info: #3B82F6;
+  --slide-table-header-success: #10B981;
+  --slide-table-header-warning: #F59E0B;
+  --slide-text-card-sub: #E8D5A3;
+  --slide-text-on-card: #FFFFFF;
+  --slide-text-on-cover: #FFFFFF;
+  --slide-text-on-paper: #0F172A;
+  --slide-typography-badge: 700 24px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-body: 400 26px /1.6 'M PLUS 1p', sans-serif;
+  --slide-typography-card-sub: 500 28px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-card-title: 700 32px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-close-title: 400 76px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-cover-lockup: 800 100px /1.02 'M PLUS 1p', sans-serif;
+  --slide-typography-cover-sub: 400 42px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-footer: 400 24px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-kpi-value: 800 104px /0.9 'M PLUS 1p', sans-serif;
+  --slide-typography-lead: 700 40px /1.5 'M PLUS 1p', sans-serif;
+  --slide-typography-section-title: 700 68px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-slide-title: 500 44px /1.4 'M PLUS 1p', sans-serif;
+  --slide-typography-statement: 700 56px /1.5 'M PLUS 1p', sans-serif;
+  /* slides2026 */
+  --slides2026-color-accent: #1D4ED8;
+  --slides2026-color-ai: #3B82F6;
+  --slides2026-color-ai-light: #5596F8;
+  --slides2026-color-card-paper: #F4EFE6;
+  --slides2026-color-copper: #C59367;
+  --slides2026-color-gold: #D3C193;
+  --slides2026-color-gold-light: #E8D5A3;
+  --slides2026-color-ink: #F1F5F9;
+  --slides2026-color-ink-2: #94A3B8;
+  --slides2026-color-ink-paper: #0F172A;
+  --slides2026-color-ink-paper-2: #334155;
+  --slides2026-color-ink-soft: #CBD5E1;
+  --slides2026-color-navy: #0F172A;
+  --slides2026-color-navy-2: #1E293B;
+  --slides2026-color-paper: #EAE1CF;
+  --slides2026-color-pill-border: #9C978C;
+  --slides2026-color-pill-border-navy: #475569;
+  --slides2026-color-rule: #CFC5B1;
+  --slides2026-color-rule-navy: #334155;
+  --slides2026-color-sl: #E85A45;
+  --slides2026-color-sl-light: #F97662;
+  --slides2026-color-sl-text: #A13629;
+  --slides2026-color-table-label-surface: #E2E8F0;
+  --slides2026-color-table-rule: #94A3B8;
+  --slides2026-color-table-surface: #FFFFFF;
+  --slides2026-font-en: Inter;
+  --slides2026-font-jp: M PLUS 1;
   /* space */
   --space-0: 0px;
   --space-1: 4px;

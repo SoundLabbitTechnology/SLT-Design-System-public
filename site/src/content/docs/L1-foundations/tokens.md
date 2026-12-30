@@ -93,6 +93,7 @@ import { Button } from '@soundlabbit/design-system/ui';
 | motion | duration、easing、reduced motion | [spacing-motion.md](./spacing-motion.md) / [motion-craft.md](./motion-craft.md) |
 | breakpoint / z-index / focus | responsive、重なり、keyboard focus | [spacing-motion.md](./spacing-motion.md) |
 | component | Button、Input、Dialog、SiteHeader などの局所仕様（例: `site-header.padding-x`、高さ駆動の chrome） | L2 コンポーネント |
+| slide | 1920×1080 のスライド器。製品 UI の surface とは別。比較表の淡色セルは `slide.table.cell-*` | 設計方針 |
 
 DADS の基本デザイン（カラー・タイポグラフィ・余白・角の形状・エレベーション等）との対応関係はデジタル庁デザインシステム（DADS）を参照モデルとする。
 
