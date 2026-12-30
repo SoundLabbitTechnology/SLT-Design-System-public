@@ -128,7 +128,7 @@
     ]
   },
   "counts": {
-    "semanticKeysPerMode": 58,
+    "semanticKeysPerMode": 59,
     "componentKeys": 234,
     "themeModes": 6
   },
@@ -140,6 +140,7 @@
       "color.action.primary-hover",
       "color.action.secondary",
       "color.action.secondary-hover",
+      "color.border.control",
       "color.border.default",
       "color.border.focus",
       "color.border.strong",
@@ -199,7 +200,7 @@
         "ai-dash / dark": "{color.gold.300}",
         "ai-dash / light": "{color.navy.800}",
         "sound-laboratory / dark": "{color.gold.300}",
-        "sound-laboratory / light": "{color.gold.500}",
+        "sound-laboratory / light": "{color.gold.700}",
         "slt-corporate / dark": "{color.gold.300}",
         "admin / light": "{color.blue.800}"
       },
@@ -207,7 +208,7 @@
         "ai-dash / dark": "{color.gold.600}",
         "ai-dash / light": "{color.navy.900}",
         "sound-laboratory / dark": "{color.gold.500}",
-        "sound-laboratory / light": "{color.gold.500}",
+        "sound-laboratory / light": "{color.gold.800}",
         "slt-corporate / dark": "{color.gold.600}",
         "admin / light": "{color.blue.700}"
       },
@@ -215,7 +216,7 @@
         "ai-dash / dark": "{color.gold.500}",
         "ai-dash / light": "{color.navy.700}",
         "sound-laboratory / dark": "{color.gold.400}",
-        "sound-laboratory / light": "{color.gold.600}",
+        "sound-laboratory / light": "{color.gold.800}",
         "slt-corporate / dark": "{color.gold.500}",
         "admin / light": "{color.blue.600}"
       },
@@ -235,6 +236,14 @@
         "slt-corporate / dark": "{color.gold.600}",
         "admin / light": "{color.blue.600}"
       },
+      "color.border.control": {
+        "ai-dash / dark": "{color.alpha.white-15}",
+        "ai-dash / light": "{color.gray.500}",
+        "sound-laboratory / dark": "{color.gray.700}",
+        "sound-laboratory / light": "{color.gold.700}",
+        "slt-corporate / dark": "{color.alpha.white-15}",
+        "admin / light": "{color.gray.500}"
+      },
       "color.border.default": {
         "ai-dash / dark": "{color.alpha.white-15}",
         "ai-dash / light": "{color.gray.200}",
@@ -247,17 +256,17 @@
         "ai-dash / dark": "{color.gold.300}",
         "ai-dash / light": "{color.blue.600}",
         "sound-laboratory / dark": "{color.gold.300}",
-        "sound-laboratory / light": "{color.gold.500}",
+        "sound-laboratory / light": "{color.gold.700}",
         "slt-corporate / dark": "{color.gold.300}",
         "admin / light": "{color.blue.600}"
       },
       "color.border.strong": {
         "ai-dash / dark": "{color.alpha.white-25}",
-        "ai-dash / light": "{color.gray.400}",
+        "ai-dash / light": "{color.gray.500}",
         "sound-laboratory / dark": "{color.alpha.gold-50}",
-        "sound-laboratory / light": "{color.gold.300}",
+        "sound-laboratory / light": "{color.gold.800}",
         "slt-corporate / dark": "{color.alpha.gold-50}",
-        "admin / light": "{color.gray.300}"
+        "admin / light": "{color.gray.500}"
       },
       "color.feedback.danger": {
         "ai-dash / dark": "{color.red.500}",
@@ -974,8 +983,8 @@
       },
       "input.border": {
         "type": "color",
-        "value": "{color.border.default}",
-        "description": null
+        "value": "{color.border.control}",
+        "description": "操作部品の境界。隣接背景に対して 3:1 以上"
       },
       "input.border-focus": {
         "type": "color",
@@ -999,8 +1008,8 @@
       },
       "input.placeholder": {
         "type": "color",
-        "value": "{color.text.disabled}",
-        "description": null
+        "value": "{color.text.secondary}",
+        "description": "例文。通常テキストとして 4.5:1 以上。disabled とは分ける"
       },
       "input.radius": {
         "type": "dimension",
@@ -1275,7 +1284,7 @@
       },
       "select.border": {
         "type": "color",
-        "value": "{color.border.default}",
+        "value": "{color.border.control}",
         "description": null
       },
       "select.border-focus": {
@@ -1806,7 +1815,7 @@
       },
       "search-box.border": {
         "type": "color",
-        "value": "{color.border.default}",
+        "value": "{color.border.control}",
         "description": null
       },
       "search-box.border-focus": {

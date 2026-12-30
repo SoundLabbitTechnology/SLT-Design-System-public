@@ -23,12 +23,12 @@
   },
   "input": {
     "bg":            { "$type": "color", "$value": "{color.surface.primary}" },
-    "border":        { "$type": "color", "$value": "{color.border.default}" },
+    "border":        { "$type": "color", "$value": "{color.border.control}", "$description": "操作部品の境界。隣接背景に対して 3:1 以上" },
     "border-focus":  { "$type": "color", "$value": "{color.border.focus}" },
     "border-error":  { "$type": "color", "$value": "{color.feedback.danger}" },
     "bg-readonly":   { "$type": "color", "$value": "{color.surface.secondary}", "$description": "DADS Readonly ステート用背景" },
     "text":          { "$type": "color", "$value": "{color.text.primary}" },
-    "placeholder":   { "$type": "color", "$value": "{color.text.disabled}" },
+    "placeholder":   { "$type": "color", "$value": "{color.text.secondary}", "$description": "例文。通常テキストとして 4.5:1 以上。disabled とは分ける" },
     "radius":        { "$type": "dimension", "$value": "{shape.radius-md}" },
     "min-height":    { "$type": "dimension", "$value": { "value": 44, "unit": "px" } }
   },
@@ -99,7 +99,7 @@
   },
   "select": {
     "bg":           { "$type": "color", "$value": "{color.surface.primary}" },
-    "border":       { "$type": "color", "$value": "{color.border.default}" },
+    "border":       { "$type": "color", "$value": "{color.border.control}" },
     "border-focus": { "$type": "color", "$value": "{color.border.focus}" },
     "border-error": { "$type": "color", "$value": "{color.feedback.danger}" },
     "text":         { "$type": "color", "$value": "{color.text.primary}" },
@@ -109,7 +109,7 @@
   },
   "combobox": {
     "bg":           { "$type": "color", "$value": "{color.surface.primary}" },
-    "border":       { "$type": "color", "$value": "{color.border.default}" },
+    "border":       { "$type": "color", "$value": "{color.border.control}" },
     "border-focus": { "$type": "color", "$value": "{color.border.focus}" },
     "border-error": { "$type": "color", "$value": "{color.feedback.danger}" },
     "text":         { "$type": "color", "$value": "{color.text.primary}" },
@@ -240,7 +240,7 @@
   },
   "search-box": {
     "bg":           { "$type": "color", "$value": "{color.surface.primary}" },
-    "border":       { "$type": "color", "$value": "{color.border.default}" },
+    "border":       { "$type": "color", "$value": "{color.border.control}" },
     "border-focus": { "$type": "color", "$value": "{color.border.focus}" },
     "text":         { "$type": "color", "$value": "{color.text.primary}" },
     "radius":       { "$type": "dimension", "$value": "{shape.radius-md}" },
@@ -330,7 +330,7 @@
   },
   "datepicker": {
     "bg":           { "$type": "color", "$value": "{color.surface.primary}" },
-    "border":       { "$type": "color", "$value": "{color.border.default}" },
+    "border":       { "$type": "color", "$value": "{color.border.control}" },
     "border-error": { "$type": "color", "$value": "{color.feedback.danger}" },
     "text":         { "$type": "color", "$value": "{color.text.primary}" },
     "radius":       { "$type": "dimension", "$value": "{shape.radius-md}" },
@@ -346,5 +346,140 @@
   },
   "carousel": {
     "nav-size":   { "$type": "dimension", "$value": { "value": 44, "unit": "px" } }
+  },
+  "slide-document": {
+    "width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1920,
+        "unit": "px"
+      }
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1080,
+        "unit": "px"
+      }
+    },
+    "pad": {
+      "$type": "dimension",
+      "$value": {
+        "value": 120,
+        "unit": "px"
+      }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "card-radius": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "pill-radius": {
+      "$type": "dimension",
+      "$value": {
+        "value": 18,
+        "unit": "px"
+      }
+    },
+    "stroke": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      }
+    },
+    "body-bottom": {
+      "$type": "dimension",
+      "$value": {
+        "value": 892,
+        "unit": "px"
+      }
+    },
+    "title": {
+      "$type": "dimension",
+      "$value": {
+        "value": 60,
+        "unit": "px"
+      }
+    },
+    "statement": {
+      "$type": "dimension",
+      "$value": {
+        "value": 52,
+        "unit": "px"
+      }
+    },
+    "lead": {
+      "$type": "dimension",
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      }
+    },
+    "card-title": {
+      "$type": "dimension",
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    },
+    "small": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "number": {
+      "$type": "dimension",
+      "$value": {
+        "value": 52,
+        "unit": "px"
+      }
+    },
+    "table-header": {
+      "$type": "dimension",
+      "$value": {
+        "value": 30,
+        "unit": "px"
+      }
+    },
+    "table-row": {
+      "$type": "dimension",
+      "$value": {
+        "value": 132,
+        "unit": "px"
+      }
+    },
+    "table-head-row": {
+      "$type": "dimension",
+      "$value": {
+        "value": 88,
+        "unit": "px"
+      }
+    },
+    "table-inset": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    }
   }
 }

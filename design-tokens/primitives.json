@@ -103,6 +103,13 @@
       "slate-90": { "$type": "color", "$value": "rgba(30, 41, 59, 0.90)" },
       "slate-60": { "$type": "color", "$value": "rgba(15, 23, 42, 0.60)" }
     },
+    "slide": {
+      "$description": "スライド比較表の淡色セル。feedback 色を paper へ 45% 混ぜた結果。器側で混色しない。",
+      "cell-danger":  { "$type": "color", "$value": "#E0896F" },
+      "cell-warning": { "$type": "color", "$value": "#E2B156" },
+      "cell-info":    { "$type": "color", "$value": "#8FA5C0" },
+      "cell-success": { "$type": "color", "$value": "#7BBD8B" }
+    },
     "grid": {
       "$description": "方眼紙グリッド線(Sound Laboratory 等)。semantic 名は --color-grid-*",
       "major-light": { "$type": "color", "$value": "{color.gold.200}", "$description": "ライト太線 accent1 #D9D2C1" },
@@ -117,13 +124,15 @@
       "en":        { "$type": "fontFamily", "$value": ["Inter", "Noto Sans JP", "sans-serif"] },
       "display":   { "$type": "fontFamily", "$value": ["Comfortaa", "M PLUS Rounded 1c", "Inter", "sans-serif"] },
       "corporate": { "$type": "fontFamily", "$value": ["M PLUS Rounded 1c", "Inter", "sans-serif"] },
+      "slide":     { "$type": "fontFamily", "$value": ["M PLUS 1p", "sans-serif"], "$description": "スライド器専用。corporate（M PLUS Rounded 1c）は変えない" },
       "admin":     { "$type": "fontFamily", "$value": ["Inter", "Noto Sans JP", "sans-serif"] },
       "mono":      { "$type": "fontFamily", "$value": ["Geist Mono", "JetBrains Mono", "Menlo", "monospace"] }
     },
     "weight": {
       "regular": { "$type": "fontWeight", "$value": 400 },
       "medium":  { "$type": "fontWeight", "$value": 500 },
-      "bold":    { "$type": "fontWeight", "$value": 700 }
+      "bold":      { "$type": "fontWeight", "$value": 700 },
+      "extrabold": { "$type": "fontWeight", "$value": 800 }
     },
     "size": {
       "$description": "1.25倍スケール(Major Third近似)、基準16px",
@@ -133,7 +142,16 @@
       "lg":   { "$type": "dimension", "$value": { "value": 20, "unit": "px" } },
       "xl":   { "$type": "dimension", "$value": { "value": 24, "unit": "px" } },
       "2xl":  { "$type": "dimension", "$value": { "value": 32, "unit": "px" } },
-      "3xl":  { "$type": "dimension", "$value": { "value": 40, "unit": "px" } }
+      "3xl":  { "$type": "dimension", "$value": { "value": 40, "unit": "px" } },
+      "slide-body":      { "$type": "dimension", "$value": { "value": 26,  "unit": "px" } },
+      "slide-sub":       { "$type": "dimension", "$value": { "value": 28,  "unit": "px" } },
+      "slide-cover-sub": { "$type": "dimension", "$value": { "value": 42,  "unit": "px" } },
+      "slide-title":     { "$type": "dimension", "$value": { "value": 44,  "unit": "px" } },
+      "slide-statement": { "$type": "dimension", "$value": { "value": 56,  "unit": "px" } },
+      "slide-section":   { "$type": "dimension", "$value": { "value": 68,  "unit": "px" } },
+      "slide-close":     { "$type": "dimension", "$value": { "value": 76,  "unit": "px" } },
+      "slide-cover":     { "$type": "dimension", "$value": { "value": 100, "unit": "px" } },
+      "slide-kpi":       { "$type": "dimension", "$value": { "value": 104, "unit": "px" } }
     },
     "lineHeight": {
       "$description": "和文は欧文より広めに取る",
@@ -162,6 +180,8 @@
     "md":   { "$type": "dimension", "$value": { "value": 8,    "unit": "px" } },
     "lg":   { "$type": "dimension", "$value": { "value": 12,   "unit": "px" } },
     "xl":   { "$type": "dimension", "$value": { "value": 16,   "unit": "px" } },
+    "2xl":  { "$type": "dimension", "$value": { "value": 20,   "unit": "px" }, "$description": "スライドのカード・パネル。UI の既存 xl（16px）は変えない" },
+    "3xl":  { "$type": "dimension", "$value": { "value": 32,   "unit": "px" }, "$description": "スライドの大パネル" },
     "full": { "$type": "dimension", "$value": { "value": 9999, "unit": "px" } }
   },
   "shadow": {

@@ -199,6 +199,7 @@
 .slt-input::placeholder,
 .slt-textarea::placeholder {
   color: var(--input-placeholder);
+  opacity: 1;
 }
 
 .slt-input:hover:not(:disabled):not(:focus),
@@ -474,6 +475,11 @@
   font-family: inherit;
   font-size: var(--font-size-md, 16px);
   line-height: 1.5;
+}
+
+.slt-combobox__input::placeholder {
+  color: var(--input-placeholder);
+  opacity: 1;
 }
 
 .slt-combobox__input:focus {
@@ -1361,6 +1367,11 @@
   background: var(--search-box-bg);
   color: var(--search-box-text);
   font: inherit;
+}
+
+.slt-search__input::placeholder {
+  color: var(--input-placeholder);
+  opacity: 1;
 }
 
 .slt-search__input:focus {
@@ -2793,6 +2804,11 @@ a.slt-menu-list__action {
   color: var(--datepicker-text, var(--color-text-primary));
   font-family: inherit;
   font-size: var(--font-size-md, 16px);
+}
+
+.slt-datepicker__input::placeholder {
+  color: var(--input-placeholder);
+  opacity: 1;
 }
 
 .slt-datepicker__input:focus-visible {

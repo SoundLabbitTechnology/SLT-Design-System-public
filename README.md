@@ -19,7 +19,7 @@ DTCG トークン、テーマ対応 CSS、React コンポーネントを **GitHu
 ```json
 {
   "dependencies": {
-    "@soundlabbit/design-system": "github:SoundLabbitTechnology/SLT-Design-System-public#v0.4.7"
+    "@soundlabbit/design-system": "github:SoundLabbitTechnology/SLT-Design-System-public#v0.5.0"
   }
 }
 ```
@@ -87,7 +87,7 @@ API と利用判断は Docs site の [コンポーネント](https://soundlabbit
 | [`dist/`](./dist/) / [`dist-ui/`](./dist-ui/) | 生成済みトークンと UI 配布物 |
 | [`site/`](./site/) | Astro Docs site（公開正本 Markdown 含む） |
 
-変更履歴は [CHANGELOG](./CHANGELOG.md) を参照してください。現行バージョン: **v0.4.7**。
+変更履歴は [CHANGELOG](./CHANGELOG.md) を参照してください。現行バージョン: **v0.5.0**。
 
 ## ライセンス
 

@@ -2,111 +2,669 @@
   "$description": "SLT Design Tokens — Tier 2: Semantic(SLT Corporate / ダークモード)。Homepages コーポレートサイトのゴールド+ダークスレート体系。",
   "color": {
     "surface": {
-      "primary":   { "$type": "color", "$value": "{color.gray.900}" },
-      "secondary": { "$type": "color", "$value": "{color.gray.800}" },
-      "tertiary":  { "$type": "color", "$value": "{color.gray.700}" },
-      "brand":     { "$type": "color", "$value": "{color.gray.900}" },
-      "inverse":   { "$type": "color", "$value": "{color.gray.0}" },
-      "overlay":   { "$type": "color", "$value": "{color.alpha.slate-90}" }
+      "primary": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.800}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.gray.700}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.gray.0}"
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{color.alpha.slate-90}"
+      }
     },
     "text": {
-      "primary":   { "$type": "color", "$value": "{color.gray.100}" },
-      "secondary": { "$type": "color", "$value": "{color.gray.400}" },
-      "disabled":  { "$type": "color", "$value": "{color.gray.500}" },
-      "inverse":   { "$type": "color", "$value": "{color.gray.900}" },
-      "link":      { "$type": "color", "$value": "{color.gold.400}" },
-      "link-hover": { "$type": "color", "$value": "{color.gold.300}" },
-      "brand":     { "$type": "color", "$value": "{color.gold.300}" }
+      "primary": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.400}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gray.500}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{color.gold.400}"
+      },
+      "link-hover": {
+        "$type": "color",
+        "$value": "{color.gold.300}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.gold.300}"
+      }
     },
     "border": {
-      "default": { "$type": "color", "$value": "{color.alpha.white-15}" },
-      "strong":  { "$type": "color", "$value": "{color.alpha.gold-50}" },
-      "focus":   { "$type": "color", "$value": "{color.gold.300}" }
+      "default": {
+        "$type": "color",
+        "$value": "{color.alpha.white-15}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.alpha.gold-50}"
+      },
+      "control": {
+        "$type": "color",
+        "$value": "{color.alpha.white-15}",
+        "$description": "入力欄など操作部品の境界。ダーク表示の既存境界を維持"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.gold.300}"
+      }
     },
     "action": {
-      "primary":         { "$type": "color", "$value": "{color.gold.300}" },
-      "primary-hover":   { "$type": "color", "$value": "{color.gold.500}" },
-      "primary-active":  { "$type": "color", "$value": "{color.gold.600}" },
-      "secondary":       { "$type": "color", "$value": "{color.gold.500}" },
-      "secondary-hover": { "$type": "color", "$value": "{color.gold.600}" }
+      "primary": {
+        "$type": "color",
+        "$value": "{color.gold.300}"
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{color.gold.500}"
+      },
+      "primary-active": {
+        "$type": "color",
+        "$value": "{color.gold.600}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gold.500}"
+      },
+      "secondary-hover": {
+        "$type": "color",
+        "$value": "{color.gold.600}"
+      }
     },
     "feedback": {
-      "success":            { "$type": "color", "$value": "{color.emerald.500}" },
-      "success-surface":    { "$type": "color", "$value": "{color.alpha.emerald-30}" },
-      "success-on-surface": { "$type": "color", "$value": "{color.emerald.300}" },
-      "warning":            { "$type": "color", "$value": "{color.amber.500}" },
-      "warning-surface":    { "$type": "color", "$value": "{color.alpha.amber-30}" },
-      "warning-on-surface": { "$type": "color", "$value": "{color.amber.400}" },
-      "danger":             { "$type": "color", "$value": "{color.red.500}" },
-      "danger-surface":     { "$type": "color", "$value": "{color.alpha.red-30}" },
-      "danger-on-surface":  { "$type": "color", "$value": "{color.red.300}" },
-      "info":               { "$type": "color", "$value": "{color.blue.500}" },
-      "info-surface":       { "$type": "color", "$value": "{color.alpha.blue-30}" },
-      "info-on-surface":    { "$type": "color", "$value": "{color.blue.300}" }
+      "success": {
+        "$type": "color",
+        "$value": "{color.emerald.500}"
+      },
+      "success-surface": {
+        "$type": "color",
+        "$value": "{color.alpha.emerald-30}"
+      },
+      "success-on-surface": {
+        "$type": "color",
+        "$value": "{color.emerald.300}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.amber.500}"
+      },
+      "warning-surface": {
+        "$type": "color",
+        "$value": "{color.alpha.amber-30}"
+      },
+      "warning-on-surface": {
+        "$type": "color",
+        "$value": "{color.amber.400}"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "{color.red.500}"
+      },
+      "danger-surface": {
+        "$type": "color",
+        "$value": "{color.alpha.red-30}"
+      },
+      "danger-on-surface": {
+        "$type": "color",
+        "$value": "{color.red.300}"
+      },
+      "info": {
+        "$type": "color",
+        "$value": "{color.blue.500}"
+      },
+      "info-surface": {
+        "$type": "color",
+        "$value": "{color.alpha.blue-30}"
+      },
+      "info-on-surface": {
+        "$type": "color",
+        "$value": "{color.blue.300}"
+      }
     },
     "interactive": {
-      "hover":  { "$type": "color", "$value": "{color.alpha.white-05}" },
-      "active": { "$type": "color", "$value": "{color.alpha.white-10}" }
+      "hover": {
+        "$type": "color",
+        "$value": "{color.alpha.white-05}"
+      },
+      "active": {
+        "$type": "color",
+        "$value": "{color.alpha.white-10}"
+      }
     }
   },
   "typography": {
     "display": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.3xl}", "fontWeight": "{font.weight.bold}", "lineHeight": "{font.lineHeight.tight}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.3xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      }
     },
     "heading-1": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.2xl}", "fontWeight": "{font.weight.bold}", "lineHeight": "{font.lineHeight.tight}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.2xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      }
     },
     "heading-2": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.xl}", "fontWeight": "{font.weight.bold}", "lineHeight": "{font.lineHeight.tight}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      }
     },
     "heading-3": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.lg}", "fontWeight": "{font.weight.medium}", "lineHeight": "{font.lineHeight.base}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.lg}",
+        "fontWeight": "{font.weight.medium}",
+        "lineHeight": "{font.lineHeight.base}"
+      }
     },
     "body": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.md}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.lineHeight.base}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.md}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.base}"
+      }
     },
     "body-small": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.sm}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.lineHeight.base}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.sm}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.base}"
+      }
     },
     "caption": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.corporate}", "fontSize": "{font.size.xs}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.lineHeight.tight}" }
+      "$value": {
+        "fontFamily": "{font.family.corporate}",
+        "fontSize": "{font.size.xs}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.tight}"
+      }
     },
     "code": {
       "$type": "typography",
-      "$value": { "fontFamily": "{font.family.mono}", "fontSize": "{font.size.sm}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.lineHeight.base}" }
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontSize": "{font.size.sm}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.base}"
+      }
     }
   },
   "focus": {
-    "ring-width":  { "$type": "dimension", "$value": { "value": 2, "unit": "px" } },
-    "ring-offset": { "$type": "dimension", "$value": { "value": 2, "unit": "px" } }
+    "ring-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      }
+    },
+    "ring-offset": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      }
+    }
   },
   "space": {
     "$description": "レイアウト余白。全 theme 共通値（primitives.space の薄いラッパー）。",
-    "xs": { "$type": "dimension", "$value": "{space.1}" },
-    "sm": { "$type": "dimension", "$value": "{space.2}" },
-    "md": { "$type": "dimension", "$value": "{space.4}" },
-    "lg": { "$type": "dimension", "$value": "{space.6}" },
-    "xl": { "$type": "dimension", "$value": "{space.8}" },
-    "2xl": { "$type": "dimension", "$value": "{space.12}" }
+    "xs": {
+      "$type": "dimension",
+      "$value": "{space.1}"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{space.4}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{space.6}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{space.8}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{space.12}"
+    }
   },
   "shape": {
     "$description": "角の形状。全 theme 共通値（primitives.radius の薄いラッパー）。",
-    "radius-sm": { "$type": "dimension", "$value": "{radius.sm}" },
-    "radius-md": { "$type": "dimension", "$value": "{radius.md}" },
-    "radius-lg": { "$type": "dimension", "$value": "{radius.lg}" },
-    "radius-full": { "$type": "dimension", "$value": "{radius.full}" }
+    "radius-sm": {
+      "$type": "dimension",
+      "$value": "{radius.sm}"
+    },
+    "radius-md": {
+      "$type": "dimension",
+      "$value": "{radius.md}"
+    },
+    "radius-lg": {
+      "$type": "dimension",
+      "$value": "{radius.lg}"
+    },
+    "radius-xl": {
+      "$type": "dimension",
+      "$value": "{radius.xl}"
+    },
+    "radius-2xl": {
+      "$type": "dimension",
+      "$value": "{radius.2xl}",
+      "$description": "スライドのカード・パネル 20px"
+    },
+    "radius-3xl": {
+      "$type": "dimension",
+      "$value": "{radius.3xl}",
+      "$description": "スライドの大パネル 32px"
+    },
+    "radius-full": {
+      "$type": "dimension",
+      "$value": "{radius.full}"
+    }
   },
   "elevation": {
     "$description": "コンポーネントの高さの度合い。全 theme 共通値（primitives.shadow の薄いラッパー）。",
-    "raised":  { "$type": "shadow", "$value": "{shadow.level1}", "$description": "Card など基本の浮き" },
-    "overlay": { "$type": "shadow", "$value": "{shadow.level2}", "$description": "Toast など一時的な浮き" },
-    "modal":   { "$type": "shadow", "$value": "{shadow.level3}", "$description": "Dialog など最前面" }
+    "raised": {
+      "$type": "shadow",
+      "$value": "{shadow.level1}",
+      "$description": "Card など基本の浮き"
+    },
+    "overlay": {
+      "$type": "shadow",
+      "$value": "{shadow.level2}",
+      "$description": "Toast など一時的な浮き"
+    },
+    "modal": {
+      "$type": "shadow",
+      "$value": "{shadow.level3}",
+      "$description": "Dialog など最前面"
+    }
+  },
+  "slide": {
+    "$description": "1920×1080 のスライド器。製品 UI の surface とは別。全 theme で同じ器。",
+    "surface": {
+      "cover": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "paper": {
+        "$type": "color",
+        "$value": "{color.gold.300}"
+      },
+      "card": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "panel": {
+        "$type": "color",
+        "$value": "{color.gold.100}"
+      }
+    },
+    "text": {
+      "on-cover": {
+        "$type": "color",
+        "$value": "{color.gray.0}"
+      },
+      "on-paper": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "on-card": {
+        "$type": "color",
+        "$value": "{color.gray.0}"
+      },
+      "card-sub": {
+        "$type": "color",
+        "$value": "{color.gold.400}"
+      }
+    },
+    "chrome": {
+      "rail-on-paper": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "rail-on-cover": {
+        "$type": "color",
+        "$value": "{color.gold.300}"
+      },
+      "badge-border": {
+        "$type": "color",
+        "$value": "{color.red.500}"
+      },
+      "badge-text": {
+        "$type": "color",
+        "$value": "{color.red.500}"
+      },
+      "logo-on-paper": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "logo-on-cover": {
+        "$type": "color",
+        "$value": "{color.gray.0}"
+      },
+      "footer-on-paper": {
+        "$type": "color",
+        "$value": "{color.gray.900}"
+      },
+      "footer-on-cover": {
+        "$type": "color",
+        "$value": "{color.gray.0}"
+      }
+    },
+    "table": {
+      "header-danger": {
+        "$type": "color",
+        "$value": "{color.red.500}"
+      },
+      "header-warning": {
+        "$type": "color",
+        "$value": "{color.amber.500}"
+      },
+      "header-info": {
+        "$type": "color",
+        "$value": "{color.blue.500}"
+      },
+      "header-success": {
+        "$type": "color",
+        "$value": "{color.emerald.500}"
+      },
+      "cell-danger": {
+        "$type": "color",
+        "$value": "{color.slide.cell-danger}"
+      },
+      "cell-warning": {
+        "$type": "color",
+        "$value": "{color.slide.cell-warning}"
+      },
+      "cell-info": {
+        "$type": "color",
+        "$value": "{color.slide.cell-info}"
+      },
+      "cell-success": {
+        "$type": "color",
+        "$value": "{color.slide.cell-success}"
+      }
+    },
+    "typography": {
+      "cover-lockup": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-cover}",
+          "fontWeight": "{font.weight.extrabold}",
+          "lineHeight": 1.02
+        }
+      },
+      "cover-sub": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-cover-sub}",
+          "fontWeight": "{font.weight.regular}",
+          "lineHeight": 1.4
+        }
+      },
+      "section-title": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-section}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": 1.4
+        }
+      },
+      "statement": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-statement}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": 1.5
+        }
+      },
+      "slide-title": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-title}",
+          "fontWeight": "{font.weight.medium}",
+          "lineHeight": 1.4
+        }
+      },
+      "lead": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.3xl}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": 1.5
+        }
+      },
+      "card-title": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.2xl}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": 1.4
+        }
+      },
+      "card-sub": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-sub}",
+          "fontWeight": "{font.weight.medium}",
+          "lineHeight": 1.4
+        }
+      },
+      "body": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-body}",
+          "fontWeight": "{font.weight.regular}",
+          "lineHeight": 1.6
+        }
+      },
+      "kpi-value": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-kpi}",
+          "fontWeight": "{font.weight.extrabold}",
+          "lineHeight": 0.9
+        }
+      },
+      "close-title": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.slide-close}",
+          "fontWeight": "{font.weight.regular}",
+          "lineHeight": 1.4
+        }
+      },
+      "footer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.xl}",
+          "fontWeight": "{font.weight.regular}",
+          "lineHeight": 1.4
+        }
+      },
+      "badge": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.slide}",
+          "fontSize": "{font.size.xl}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": 1.4
+        }
+      }
+    }
+  },
+  "slides2026": {
+    "color": {
+      "navy": {
+        "$type": "color",
+        "$value": "#0F172A"
+      },
+      "navy-2": {
+        "$type": "color",
+        "$value": "#1E293B"
+      },
+      "rule-navy": {
+        "$type": "color",
+        "$value": "#334155"
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#F1F5F9"
+      },
+      "ink-2": {
+        "$type": "color",
+        "$value": "#94A3B8"
+      },
+      "ink-soft": {
+        "$type": "color",
+        "$value": "#CBD5E1"
+      },
+      "gold": {
+        "$type": "color",
+        "$value": "#D3C193"
+      },
+      "gold-light": {
+        "$type": "color",
+        "$value": "#E8D5A3"
+      },
+      "copper": {
+        "$type": "color",
+        "$value": "#C59367"
+      },
+      "paper": {
+        "$type": "color",
+        "$value": "#EAE1CF"
+      },
+      "card-paper": {
+        "$type": "color",
+        "$value": "#F4EFE6"
+      },
+      "rule": {
+        "$type": "color",
+        "$value": "#CFC5B1"
+      },
+      "pill-border": {
+        "$type": "color",
+        "$value": "#9C978C"
+      },
+      "pill-border-navy": {
+        "$type": "color",
+        "$value": "#475569"
+      },
+      "ink-paper": {
+        "$type": "color",
+        "$value": "#0F172A"
+      },
+      "ink-paper-2": {
+        "$type": "color",
+        "$value": "#334155"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#1D4ED8"
+      },
+      "sl": {
+        "$type": "color",
+        "$value": "#E85A45"
+      },
+      "sl-text": {
+        "$type": "color",
+        "$value": "#A13629"
+      },
+      "sl-light": {
+        "$type": "color",
+        "$value": "#F97662"
+      },
+      "ai": {
+        "$type": "color",
+        "$value": "#3B82F6"
+      },
+      "ai-light": {
+        "$type": "color",
+        "$value": "#5596F8"
+      },
+      "table-surface": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "table-label-surface": {
+        "$type": "color",
+        "$value": "#E2E8F0"
+      },
+      "table-rule": {
+        "$type": "color",
+        "$value": "#94A3B8"
+      }
+    },
+    "font": {
+      "jp": {
+        "$type": "fontFamily",
+        "$value": "M PLUS 1"
+      },
+      "en": {
+        "$type": "fontFamily",
+        "$value": "Inter"
+      }
+    }
   }
 }
